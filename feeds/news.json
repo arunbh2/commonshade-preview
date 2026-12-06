@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-06T07:52:23.516Z",
+ "updated": "2026-12-06T20:45:01.515Z",
  "keepDays": 14,
  "sources": [
   {
    "name": "regional news outlets",
    "ok": true,
-   "found": 513
+   "found": 512
   },
   {
    "name": "GDELT Project",
    "ok": false,
    "found": 0,
-   "error": "HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us"
+   "error": "fetch failed: UND_ERR_CONNECT_TIMEOUT"
   }
  ],
  "query": "(heatwave OR \"heat wave\" OR \"extreme heat\" OR \"heat stress\" OR heatstroke OR \"heat index\") (India OR Bangladesh OR Nepal OR \"Sri Lanka\" OR Pakistan OR Bhutan OR Maldives OR Cambodia OR Indonesia OR Philippines OR Singapore OR Thailand OR Vietnam OR Malaysia OR Myanmar OR Laos) sourcelang:english",
@@ -61,14 +61,6 @@
    "url": "https://newsinfo.inquirer.net/2345879/3-areas-hit-dangerous-heat-index-level-on-monday-pagasa",
    "domain": "newsinfo.inquirer.net",
    "date": "2026-11-23T20:48:09Z",
-   "place": "Philippines",
-   "via": "Inquirer"
-  },
-  {
-   "title": "Coron, Cuyo forecast to have ‘dangerous’ heat index on Nov. 22",
-   "url": "https://newsinfo.inquirer.net/2345114/cuyo-curon-in-palawan-heat-index-to-hit-dangerous-level-on-nov-22",
-   "domain": "newsinfo.inquirer.net",
-   "date": "2026-11-22T09:38:44Z",
    "place": "Philippines",
    "via": "Inquirer"
   }
