@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T18:59:28.159Z",
+ "updated": "2026-12-25T06:33:29.894Z",
  "keepDays": 14,
  "sources": [
   {
    "name": "regional news outlets",
    "ok": true,
-   "found": 492
+   "found": 522
   },
   {
    "name": "GDELT Project",
